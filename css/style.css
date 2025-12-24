@@ -1,0 +1,42 @@
+.parentDiv {
+    display: block;
+    text-align: center;
+}
+
+
+.hedTag {
+    font-family: Arial, sans-serif;
+}
+
+.childDiv {
+    margin-top: 50px;
+}
+
+.red {
+    color: orange;
+    font-size: 50px;
+}
+
+.mid {
+    font-size: 20px;
+    padding: 5px 10px;
+    background-color: yellow;
+    border: none;
+    border-radius: 5px;
+}
+
+#mid {
+    background-color: orange;
+    cursor: pointer;
+}
+
+#mid:hover {
+    background-color: rgb(165, 194, 2);
+    color: white;
+}
+
+#weatherInfo {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 50px;
+}
